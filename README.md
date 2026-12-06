@@ -70,8 +70,8 @@ articles/            选型科普文章（157）
 
 ## 仓库入口
 
-- GitHub：https://github.com/&lt;GITHUB_USER&gt;/sandi-knowledge-base（Pages：https://<GITHUB_USER>.github.io/sandi-knowledge-base/）
-- Gitee：https://gitee.com/&lt;GITEE_USER&gt;/sandi-knowledge-base
+- GitHub：https://github.com/xuehaihua/sandi-knowledge-base（Pages：https://xuehaihua.github.io/sandi-knowledge-base/）
+- Gitee：https://gitee.com/mimoyin-website/sandi-knowledge-base
 
 > 两个平台内容完全一致，参数与型号不会两边不同步。
 

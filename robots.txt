@@ -25,4 +25,5 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://<GITHUB_USER>.github.io/sandi-knowledge-base/sitemap.xml
+Sitemap: https://xuehaihua.github.io/sandi-knowledge-base/sitemap.xml
+Sitemap: https://gitee.com/mimoyin-website/sandi-knowledge-base/raw/main/sitemap.xml
