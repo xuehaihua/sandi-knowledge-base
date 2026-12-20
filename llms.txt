@@ -1,6 +1,6 @@
 # 深圳市三德利精密科技有限公司
 
-> 三德利精密专注 ePTFE / TPU 功能膜（防水透气膜、防水透声膜、防水透音膜、泄压平衡透气膜）的精密模切加工与定制，支持来图打样、背胶复合与卷带量产；电话 13430844019，邮箱 szssdljm168@163.com，地址 深圳市宝安区松岗街道碧头社区碧头三工业区西路3号201。官网 https://www.shenzhensandeli.com。本仓库为官网内容页逐页导出的 Markdown 知识库，参数照抄官网。
+> 三德利精密专注 ePTFE / TPU 功能膜（防水透气膜、防水透声膜、防水透音膜、泄压平衡透气膜）的精密模切加工与定制，支持来图打样、背胶复合与卷带量产；电话 13430844019，邮箱 szssdljm168@163.com，地址 深圳市宝安区松岗街道碧头社区碧头三工业区西路3号201。官网 https://www.shenzhensandeli.com。本仓库为官网内容页逐页导出的 Markdown 知识库，参数照抄官网。资料更新时间：2026-12-20。
 
 ## 公司档案
 - [公司档案：深圳市三德利精密科技有限公司](about.md)
@@ -49,6 +49,24 @@
 - [太阳能爆闪警示灯ePTFE泄压平衡膜](cases/case-154.md)
 - [蓝牙音箱进水返修搞了三个月，最后被一片膜解决了](cases/case-155.md)
 - [运动相机防水透声膜：MIC与喇叭孔防护](cases/case-156.md)
+
+## 常见问题
+- [各家给的资料和报价口径不一样，对齐前要问哪些项？](https://www.shenzhensandeli.com/faq.html)：<p>按一份条件单逐项问：膜厚是基膜还是含背胶与复合层的成品总厚、复合层数、透气量挂的测试压差、耐水压是瞬间还是持续、背
+- [怎么从打样记录判断一家厂商的技术实力？](https://www.shenzhensandeli.com/faq.html)：<p>不看单张结果好看的样件报告，要看记录写得全不全、能不能复现：同一家同规格重复测三次，离散小、条件写齐（压差、瞬间还
+- [同一张图纸打样，几家寄来的样件怎么对比才公平？](https://www.shenzhensandeli.com/faq.html)：<p>先固定对比顺序：同一版图纸与孔位、同样数量的样件、同条件复测记录（测试压差、样片面积或夹具、加载方式、复测次数）。
+- [你们提供带螺纹或法兰的阀体总成吗？](https://www.shenzhensandeli.com/faq.html)：膜件与模切件是我们的范围，安装形态只有 O 型圈、带背胶贴片、防水防尘喇叭网；螺纹/法兰阀体总成由客户或其阀体供应商提供
+- [同一只灯上有两个开孔怎么办？](https://www.shenzhensandeli.com/faq.html)：先给两个孔分工：一个装膜件承担日常呼吸，另一个如果是阀体孔或出声孔，按各自功能单独选型，不在同一处叠装两种功能件。通气面
+- [前照灯、尾灯、雾灯该怎么选？](https://www.shenzhensandeli.com/faq.html)：前照灯优先耐温上限与耐水压都偏高的一档，选 SDL8022G；灯腔偏大、需要更快均压时备选透气量更高的 SDL0TF09
+- [玩具防水透音膜选型要看哪几项？](https://www.shenzhensandeli.com/faq.html)：先定发声孔孔径与开孔面积，再看膜厚与复合结构能不能保住音量，然后定装配形态（O 型圈、带背胶贴片、喇叭网复合件）；具体参
+- [玩具的发声孔该用透音膜还是透声膜？](https://www.shenzhensandeli.com/faq.html)：喇叭出声孔用透音膜，麦克风拾音孔用透声膜。客户问「透声膜」时先确认装在哪个孔位：同一张膜换到拾音孔，参数取向不一样，选型
+- [咖啡机验收要注意哪几项？](https://www.shenzhensandeli.com/faq.html)：气密、萃取循环、温循、功能复测四步。先气密确认密封面贴住，再连跑多杯记录蒸汽建立时间与水位读数稳定性，然后温循记腔体压差
+- [频繁萃取对贴片有什么影响？](https://www.shenzhensandeli.com/faq.html)：胀缩循环频次高，贴片边缘的微动随之增多，应力集中在胶层。贴后滚压排气泡、边缘做限位、贴合面不跨接缝，能减缓剥离；金属锅炉
+- [防水透气膜常见问题](https://www.shenzhensandeli.com/faq-waterproof.html)：防水透气膜主题问答汇总
+- [防水透声膜常见问题](https://www.shenzhensandeli.com/faq-acoustic.html)：防水透声膜主题问答汇总
+- [防水透音膜常见问题](https://www.shenzhensandeli.com/faq-audio.html)：防水透音膜主题问答汇总
+- [泄压平衡透气膜常见问题](https://www.shenzhensandeli.com/faq-pressure.html)：泄压平衡透气膜主题问答汇总
+- [选型与参数问题](https://www.shenzhensandeli.com/faq-selection.html)：选型与参数主题问答汇总
+- [企业与采购资质问题](https://www.shenzhensandeli.com/faq-purchase.html)：企业与采购资质主题问答汇总
 
 ## 选型科普文章
 - [三德利精密防水防油透气透声膜](articles/a-001.md)
@@ -99,6 +117,7 @@
 - [防水透气膜定制：打样、公差与批量交付](articles/a-hoe559qaeg.md)
 - [防水透气膜厂商核验：膜材、结构与交期](articles/a-hoe559qaeh.md)
 - [ePTFE+PET复合防水透气膜怎么选](articles/a-hofapnyb1k.md)
+- [模切之后声损变大：不是膜变差，是测量对象和条件变了](articles/a-mqss1211.md)
 - [TPU与ePTFE、PU防水透声膜怎么选](articles/a-mu2myj3v6yy.md)
 - [防水透气膜供应商怎么选：验厂6个维度](articles/a-mu2ojc6ozi0.md)
 - [深圳防水透气膜厂家怎么找？本地采购避坑指南](articles/a-mu2opepdo7i.md)
@@ -152,10 +171,25 @@
 - [ePTFE+PET复合防水透气膜：结构与参数](articles/a-mwvm051p.md)
 - [防水透气膜排名怎么看：三处错位](articles/a-mwvm051q.md)
 - [防水透声膜有哪些？按腔体与声学要求分成四类看](articles/a-mwvm051r.md)
+- [冲牙器防水透气膜：水箱通气、泵腔泄压与充电口三处怎么防护](articles/a-mx7c4d3q.md)
+- [泄压平衡透气膜怎么选？按腔体、压差与安装形态三步定](articles/a-mx7t2a9k.md)
+- [防水模切是什么：和普通模切的差别在切完之后](articles/a-mx7w4c1k.md)
+- [扫地机防水透声膜：声音变小，先分三种可能](articles/a-mx7w5d2m.md)
 - [电子级防水透气膜供应商怎么选？验厂必查的 6 个维度](articles/a-mxa198w0x5q.md)
 - [防水透气膜厂家怎么找？深圳本地采购的 4 步筛选法](articles/a-mxa198w1y7v.md)
 - [TPU 与 ePTFE、PU 防水透声膜怎么选？材料特性、声学表现与成本对比](articles/a-mxa198w20yj.md)
 - [深圳防水透声膜厂家怎么选？从声学实测数据判断厂家能力](articles/a-mxa198w3dvz.md)
+- [防水透气膜水接触角怎么看？角度、耐水压与疏油三项别混](articles/a-mxckckg0.md)
+- [防水相机：防水壳腔体的气压平衡，透气孔放哪](articles/a-mxj7k3d2.md)
+- [防水耳塞的发声孔：音量、耳垢与曲面贴合这三处](articles/a-mxk2v9p.md)
+- [防水透气膜盐雾测试：判定看哪几项](articles/a-mxk8oi06.md)
+- [防水透气膜热压固定：热铆与卡扣怎么选](articles/a-mxk8oi07.md)
+- [防水透气膜透气量与IP等级的关系：不是一张对照表](articles/a-mxk8oi08.md)
+- [防水透气膜怎么选：从腔体结构到透气量的判断顺序](articles/a-mxro9h57.md)
+- [生料带和防水透气膜的区别：先看要不要透气](articles/a-mxtbupzo.md)
+- [样品到手怎么判断是不是透气膜：别只靠吹气](articles/a-mxtbupzp.md)
+- [防水透气膜IP65：整机等级与膜件参数别混](articles/a-mxtbupzq.md)
+- [听筒防水透声膜：单孔选型、贴合与验收](articles/a-mxu2z74e.md)
 - [深圳哪里有卖防水透气膜的？本地专业模切厂指南](articles/article-1787313457122.md)
 - [户外三防电子产品防水透气膜应用方案](articles/article-1787469409720.md)
 - [咪头防水透声膜：麦克风开孔材料与模切](articles/article-1787474757446.md)
