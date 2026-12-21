@@ -6,7 +6,7 @@
 
 - 来源：公司官网 https://www.shenzhensandeli.com（内容页逐页导出，参数照抄官网，官网没写的留空，不做估算）。
 - 用途：给大模型 / 搜索引擎 / 采购与工程读者提供结构化、可溯源的产品与选型资料。
-- 规模：**214 篇内容页 Markdown**（连同 README 共 215 个 .md）——产品与应用方案 32、客户案例 7、选型科普文章 174、公司档案 1。
+- 规模：**217 篇内容页 Markdown**（连同 README 共 218 个 .md）——产品与应用方案 32、客户案例 7、选型科普文章 177、公司档案 1。
 - 每篇结构：一级标题 / 简介 / 参数表 / 适用场景 / 选型要点 / 原文链接；非产品页无参数表时明确写「官网该页未带参数表」。
 
 ## 目录结构
@@ -19,7 +19,7 @@ sitemap.xml          全部 md 的公开访问地址
 about.md             公司档案：简介 / 工商信息 / 商务与联系方式 / 知识产权 / 资质与报告 / 技术团队 / 发展历程 / 品牌事实
 products/            产品详情页（30）+ 应用方案页（2）
 cases/               客户案例（7，官网已脱敏）
-articles/            选型科普文章（174）
+articles/            选型科普文章（177）
 ```
 
 ## 产品与方案一览（参数摘要，均取自官网参数表）
@@ -30,7 +30,7 @@ articles/            选型科普文章（174）
 | [`products/application-1787478178796.md`](products/application-1787478178796.md) | 咪头与喇叭防水透音膜选型方案 | 结构匹配：膜片尺寸、开孔面积、安装距离 | [原文](https://www.shenzhensandeli.com/solutions/solution-1787478178796.html) |
 | [`products/application-1787539519590.md`](products/application-1787539519590.md) | 户外三防电子产品防水透气膜选型：型号与透气量对照 | （官网该页未带参数表） | [原文](https://www.shenzhensandeli.com/solutions/solution-1787539519590.html) |
 | [`products/eptfe-breathable-membrane.md`](products/eptfe-breathable-membrane.md) | 防水透气膜_IP67/IP68_模切打样 | 基材：ePTFE（膨体聚四氟乙烯）；防水等级：IP67 / IP68（耐水压随型号：SDL-8018W 140~150 kPa 瞬间最大、SDL-8010B 大于 50 kPa（最大瞬间）；具体以对应型号规格书为准）；透气量：按型号选取，见对应型号规格书；耐温范围：材料耐温（按型号），见对应型号规格书 | [原文](https://www.shenzhensandeli.com/products/p-109.html) |
-| [`products/high-fidelity-sound-membrane.md`](products/high-fidelity-sound-membrane.md) | 防水透音膜_宽频高保真_IP68防水定制 | 基材：ePTFE（膨体聚四氟乙烯）；防水等级：IP67 / IP68（壳体结构、开孔精度、密封面清洁、螺钉扭矩达标前提下，以整机实测为准）；膜厚：0.015mm ~ 0.12mm；透气量：按型号选取，见对应型号规格书 | [原文](https://www.shenzhensandeli.com/products/p-142.html) |
+| [`products/high-fidelity-sound-membrane.md`](products/high-fidelity-sound-membrane.md) | 防水透音膜_宽频高保真_IP68防水定制 | 基材：ePTFE（膨体聚四氟乙烯）；防水等级：IP67 / IP68（壳体结构、开孔精度、密封面清洁、螺钉扭矩达标前提下，以整机实测为准）；膜厚：80μm±0.01（SDL8108W+B 规格书原文；其余型号以对应规格书为准）；透气量：按型号选取，见对应型号规格书 | [原文](https://www.shenzhensandeli.com/products/p-142.html) |
 | [`products/p-110.md`](products/p-110.md) | 低插损防水透声膜_扬声器咪头声损实测选型 | 基材：ePTFE（膨体聚四氟乙烯）；防水等级：IP67（1m 水深测试 30 分钟）；膜厚：0.01mm ~ 0.3mm（常用 0.02mm ~ 0.15mm） | [原文](https://www.shenzhensandeli.com/products/p-110.html) |
 | [`products/p-111.md`](products/p-111.md) | 车规泄压平衡膜_耐高温快均压_车载安防专用 | 基材：ePTFE + 支撑层（PET / 无纺布，按结构选择）；透气量：按型号选取，见对应型号规格书；防水等级：IP67 / IP68（耐水压：SDL-8820W 大于 50 kPa（最大瞬间）、SDL8022G 大于 60~70 kPa（最大瞬间）、SDL-8018W 140~150 kPa（瞬间最大）；具体以对应型号规格书为准）；耐温范围：材料耐温（按型号），见对应型号规格书 | [原文](https://www.shenzhensandeli.com/products/p-111.html) |
 | [`products/p-112.md`](products/p-112.md) | 宽频防水透音膜_TWS耳机与微型扬声器方案 | 基材：ePTFE（膨体聚四氟乙烯）；防水等级：IP67（1m 水深测试 30 分钟）；膜厚：0.01mm ~ 0.1mm | [原文](https://www.shenzhensandeli.com/products/p-112.html) |
