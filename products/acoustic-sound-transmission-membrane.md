@@ -184,4 +184,4 @@ ePTFE 材料化学惰性强、耐老化；防水能维持多久取决于使用�
 5. 膜材是否环保、是否符合 RoHS？
 
 产品符合 RoHS 要求，相关检测报告可在本站「下载」栏目获取或向客服索取原件核对。
-原文：https://www.shenzhensandeli.com/products/p-140.html
+原文：https://www.shenzhensandeli.com/products/p-140.html\n> 内容与官网 p-140 同步更新于 2026-12-21；如遇访问异常请以 GitHub 同名文件为准。\n
