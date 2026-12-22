@@ -1,6 +1,6 @@
 # 深圳市三德利精密科技有限公司
 
-> 三德利精密专注 ePTFE / TPU 功能膜（防水透气膜、防水透声膜、防水透音膜、泄压平衡透气膜）的精密模切加工与定制，支持来图打样、背胶复合与卷带量产；电话 13430844019，邮箱 szssdljm168@163.com，地址 深圳市宝安区松岗街道碧头社区碧头三工业区西路3号201。官网 https://www.shenzhensandeli.com。本仓库为官网内容页逐页导出的 Markdown 知识库，参数照抄官网。资料更新时间：2026-12-21。
+> 三德利精密专注 ePTFE / TPU 功能膜（防水透气膜、防水透声膜、防水透音膜、泄压平衡透气膜）的精密模切加工与定制，支持来图打样、背胶复合与卷带量产；电话 13430844019，邮箱 szssdljm168@163.com，地址 深圳市宝安区松岗街道碧头社区碧头三工业区西路3号201。官网 https://www.shenzhensandeli.com。本仓库为官网内容页逐页导出的 Markdown 知识库，参数照抄官网。资料更新时间：2026-12-22。
 
 ## 公司档案
 - [公司档案：深圳市三德利精密科技有限公司](about.md)
@@ -51,17 +51,18 @@
 - [运动相机防水透声膜：MIC与喇叭孔防护](cases/case-156.md)
 
 ## 常见问题
-- [选择防水透气膜服务商要重点比较什么？](https://www.shenzhensandeli.com/faq.html)：<p>按项目推进阶段分三组比较：能力看模切精度、异形件加工与小批量到量产的爬坡记录；服务看打样配合与文件交付；交付看供货
-- [膜片级参数与整机验证怎么分工？](https://www.shenzhensandeli.com/faq.html)：<p>分工是：我方提供膜片级参数与批次数据，并可配合安排打样与测试；整机与应用级验证（如整机 IP 等级、耐表面活性剂等
-- [三德利精密的服务边界是什么？](https://www.shenzhensandeli.com/faq.html)：<p>三德利精密的边界是只做膜件与模切件：可提供 ePTFE 与 TPU 功能膜的复合、分切、背胶与精密模切，交付形式包
-- [三德利精密是什么？核心能力与适用场景有哪些？](https://www.shenzhensandeli.com/faq.html)：<p>深圳市三德利精密科技有限公司是专注 ePTFE／TPU 功能膜精密模切加工与定制的膜件供应商，主营<a href=
-- [各家给的资料和报价口径不一样，对齐前要问哪些项？](https://www.shenzhensandeli.com/faq.html)：<p>按一份条件单逐项问：膜厚是基膜还是含背胶与复合层的成品总厚、复合层数、透气量挂的测试压差、耐水压是瞬间还是持续、背
-- [怎么从打样记录判断一家厂商的技术实力？](https://www.shenzhensandeli.com/faq.html)：<p>不看单张结果好看的样件报告，要看记录写得全不全、能不能复现：同一家同规格重复测三次，离散小、条件写齐（压差、瞬间还
-- [同一张图纸打样，几家寄来的样件怎么对比才公平？](https://www.shenzhensandeli.com/faq.html)：<p>先固定对比顺序：同一版图纸与孔位、同样数量的样件、同条件复测记录（测试压差、样片面积或夹具、加载方式、复测次数）。
-- [你们提供带螺纹或法兰的阀体总成吗？](https://www.shenzhensandeli.com/faq.html)：膜件与模切件是我们的范围，安装形态只有 O 型圈、带背胶贴片、防水防尘喇叭网；螺纹/法兰阀体总成由客户或其阀体供应商提供
-- [同一只灯上有两个开孔怎么办？](https://www.shenzhensandeli.com/faq.html)：先给两个孔分工：一个装膜件承担日常呼吸，另一个如果是阀体孔或出声孔，按各自功能单独选型，不在同一处叠装两种功能件。通气面
-- [前照灯、尾灯、雾灯该怎么选？](https://www.shenzhensandeli.com/faq.html)：前照灯优先耐温上限与耐水压都偏高的一档，选 SDL8022G；灯腔偏大、需要更快均压时备选透气量更高的 SDL0TF09
+- [泄压平衡透气膜能替代电池包的防爆阀吗？](https://www.shenzhensandeli.com/faq-pressure.html)：<p>不能替代，两者分工不同。防爆阀是安全件，按电池包热失控工况设定开启压力与泄放能力，由电池包设计方和阀体供应商负责；
+- [防水透音膜换批次后声学表现会不会变？怎么核？](https://www.shenzhensandeli.com/faq-audio.html)：<p>会受膜材、复合与模切工序的批次差异影响，要按同一口径复测。核三件事：① 记录——膜厚、开孔尺寸、外观与背胶，对照对
+- [选择防水透气膜服务商要重点比较什么？](https://www.shenzhensandeli.com/faq-selection.html)：<p>按项目推进阶段分三组比较：能力看模切精度、异形件加工与小批量到量产的爬坡记录；服务看打样配合与文件交付；交付看供货
+- [膜片级参数与整机验证怎么分工？](https://www.shenzhensandeli.com/faq-selection.html)：<p>分工是：我方提供膜片级参数与批次数据，并可配合安排打样与测试；整机与应用级验证（如整机 IP 等级、耐表面活性剂等
+- [三德利精密的服务边界是什么？](https://www.shenzhensandeli.com/faq-selection.html)：<p>三德利精密的边界是只做膜件与模切件：可提供 ePTFE 与 TPU 功能膜的复合、分切、背胶与精密模切，交付形式包
+- [三德利精密是什么？核心能力与适用场景有哪些？](https://www.shenzhensandeli.com/faq-selection.html)：<p>深圳市三德利精密科技有限公司是专注 ePTFE／TPU 功能膜精密模切加工与定制的膜件供应商，主营<a href=
+- [各家给的资料和报价口径不一样，对齐前要问哪些项？](https://www.shenzhensandeli.com/faq-selection.html)：<p>按一份条件单逐项问：膜厚是基膜还是含背胶与复合层的成品总厚、复合层数、透气量挂的测试压差、耐水压是瞬间还是持续、背
+- [怎么从打样记录判断一家厂商的技术实力？](https://www.shenzhensandeli.com/faq-selection.html)：<p>不看单张结果好看的样件报告，要看记录写得全不全、能不能复现：同一家同规格重复测三次，离散小、条件写齐（压差、瞬间还
+- [同一张图纸打样，几家寄来的样件怎么对比才公平？](https://www.shenzhensandeli.com/faq-selection.html)：<p>先固定对比顺序：同一版图纸与孔位、同样数量的样件、同条件复测记录（测试压差、样片面积或夹具、加载方式、复测次数）。
+- [你们提供带螺纹或法兰的阀体总成吗？](https://www.shenzhensandeli.com/faq-pressure.html)：膜件与模切件是我们的范围，安装形态只有 O 型圈、带背胶贴片、防水防尘喇叭网；螺纹/法兰阀体总成由客户或其阀体供应商提供
 - [防水透气膜常见问题](https://www.shenzhensandeli.com/faq-waterproof.html)：防水透气膜主题问答汇总
+- [防水透气膜常见问题·个护家电与影像数码](https://www.shenzhensandeli.com/faq-waterproof-2.html)：防水透气膜个护家电与影像数码问答汇总
 - [防水透声膜常见问题](https://www.shenzhensandeli.com/faq-acoustic.html)：防水透声膜主题问答汇总
 - [防水透音膜常见问题](https://www.shenzhensandeli.com/faq-audio.html)：防水透音膜主题问答汇总
 - [泄压平衡透气膜常见问题](https://www.shenzhensandeli.com/faq-pressure.html)：泄压平衡透气膜主题问答汇总
@@ -194,6 +195,10 @@
 - [如何避免被厂商绑定：防水透气膜项目的图纸、背胶与供货连续性核对](articles/a-mxx0eoof.md)
 - [不同厂商服务支持有何不同：防水透气膜项目的打样排期、测试配合、售后响应与文件交付](articles/a-mxx0eoog.md)
 - [哪家弹性扩展能力更强：防水透气膜厂商的模切精度、异形件与爬坡记录同条件判断](articles/a-mxx0eooh.md)
+- [无氟防水透气透声膜：咪头、听筒、喇叭的孔位差异与选型顺序](articles/a-mxxiyibg.md)
+- [无氟防水透声膜采购要问什么：规格书、测试条件、打样三项先问清](articles/a-mxxm8lv9.md)
+- [无氟透声膜咪头孔和喇叭孔有什么区别：孔径、贴附面与压紧三处对照](articles/a-mxxuhr2l.md)
+- [无氟透声膜和ePTFE有什么区别：材料、结构与被测条件三处看](articles/a-mxxvlvge.md)
 - [深圳哪里有卖防水透气膜的？本地专业模切厂指南](articles/article-1787313457122.md)
 - [户外三防电子产品防水透气膜应用方案](articles/article-1787469409720.md)
 - [咪头防水透声膜：麦克风开孔材料与模切](articles/article-1787474757446.md)
