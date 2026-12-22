@@ -40,6 +40,7 @@
 ## 应用方案
 - [咪头与喇叭防水透音膜选型方案](products/application-1787478178796.md)
 - [户外三防电子产品防水透气膜选型：型号与透气量对照](products/application-1787539519590.md)
+- [路灯防水透气膜选型方案：结露、压差与 IP 防护怎么配](products/application-1796622400000.md)
 
 ## 客户案例
 - [电动牙刷案例：SDL8018W泄压平衡膜](cases/case-117.md)
@@ -68,6 +69,16 @@
 - [泄压平衡透气膜常见问题](https://www.shenzhensandeli.com/faq-pressure.html)：泄压平衡透气膜主题问答汇总
 - [选型与参数问题](https://www.shenzhensandeli.com/faq-selection.html)：选型与参数主题问答汇总
 - [企业与采购资质问题](https://www.shenzhensandeli.com/faq-purchase.html)：企业与采购资质主题问答汇总
+
+## 常见问题主题页
+- [防水透声膜常见问题](faq/faq-acoustic.md)
+- [防水透音膜常见问题](faq/faq-audio.md)
+- [泄压平衡透气膜常见问题](faq/faq-pressure.md)
+- [企业与采购资质常见问题](faq/faq-purchase.md)
+- [选型与参数常见问题](faq/faq-selection.md)
+- [防水透气膜常见问题：个护家电与影像数码](faq/faq-waterproof-2.md)
+- [防水透气膜常见问题](faq/faq-waterproof.md)
+- [常见问题](faq/faq.md)
 
 ## 选型科普文章
 - [三德利精密防水防油透气透声膜](articles/a-001.md)
