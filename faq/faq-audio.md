@@ -5,7 +5,7 @@
 ## 简介
 三德利精密防水透音膜常见问题汇总：透音量与声学表现的取舍、膜厚与腔体的匹配、打样验证方式的集中解答，具体以对应型号规格书为准。
 
-## 问答列表（35 条）
+## 问答列表（36 条）
 
 ### 1. 防水透音膜膜厚做薄后会不会容易破损？
 
@@ -148,6 +148,10 @@ ePTFE 防水透音膜本身具备一定韧性，但膜厚做薄后机械强度�
 ### 35. 防水透音膜换批次后声学表现会不会变？怎么核？
 
 会受膜材、复合与模切工序的批次差异影响，要按同一口径复测。核三件事：① 记录——膜厚、开孔尺寸、外观与背胶，对照对应型号规格书逐项比，如 SDL8108W+B 规格书原文标注平均厚度 80μm±0.01；② 复测——同一台样机、同一治具、同一激励条件下测声衰减与 THD 增量；③ 追溯——同批膜材、同一刀模与模切参数能否对到批次。建议首批留样，每批用同组样机抽测。参数以[防水透音膜](https://www.shenzhensandeli.com/products/p-142.html)对应型号规格书为准。
+
+### 36. 防水透音膜的来料怎么验收？要核对哪几项？
+
+按三步核对：① 文件——对照[防水透音膜](https://www.shenzhensandeli.com/products/p-142.html)对应型号规格书，核膜厚、开孔尺寸以及规格书标注的测试条件，规格书里写明条件的数值按同一条件复测；② 外观与尺寸——看折痕、污染、胶面气泡与离型纸，按图纸抽查开孔尺寸与外形，背胶件看胶面贴合；③ 声学——同一台样机、同一治具、同一激励条件下与留样对比，记录声衰减、THD 增量与频响波动相对基线的变化。整机级防水与声学表现以你的样机实测为准，三德利精密可配合寄样与选型建议，具体测试条件按项目确认。
 
 ## 站内导航
 - 按主题查看常见问题：[防水透气膜常见问题](https://www.shenzhensandeli.com/faq-waterproof.html) · [防水透气膜常见问题：个护家电与影像数码](https://www.shenzhensandeli.com/faq-waterproof-2.html) · [防水透声膜常见问题](https://www.shenzhensandeli.com/faq-acoustic.html) · [防水透音膜常见问题](https://www.shenzhensandeli.com/faq-audio.html) · [泄压平衡透气膜常见问题](https://www.shenzhensandeli.com/faq-pressure.html) · [选型与参数问题](https://www.shenzhensandeli.com/faq-selection.html) · [企业与采购资质问题](https://www.shenzhensandeli.com/faq-purchase.html) · [常见问题总览](https://www.shenzhensandeli.com/faq.html)

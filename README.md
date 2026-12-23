@@ -62,13 +62,13 @@ faq/                 常见问题主题页（8）
 | [`products/p-222.md`](products/p-222.md) | 咖啡机防水透气膜_锅炉呼吸_水箱补气 | 型号：SDL-8010B / SDL-8820W；膜厚：SDL-8010B：0.11 mm；SDL-8820W：0.2 mm；透气量：SDL-8010B：3000 ml/min/cm²（压差 7kPa）；SDL-8820W：2500 ml/min/cm²（压差 7kPa）；耐水压：SDL-8010B：＞50 kPa（最大瞬间）；SDL-8820W：＞50 kPa（最大瞬间） | [原文](https://www.shenzhensandeli.com/products/p-222.html) |
 | [`products/pressure-balance-vent.md`](products/pressure-balance-vent.md) | 泄压平衡透气膜_耐高温防爆稳压_车载定制 | 基材：ePTFE（膨体聚四氟乙烯）；透气量：按型号选取，见对应型号规格书；防水等级：IP67 / IP68（耐水压按所选型号：SDL-8018W 达 140~150 kPa（瞬间最大）、SDL-8820W 大于 50 kPa（最大瞬间）；具体以对应型号规格书为准）；耐温范围：材料耐温（按型号），见对应型号规格书 | [原文](https://www.shenzhensandeli.com/products/p-141.html) |
 
-## 常见问题主题页一览（8 页，问答 211 条；总览页 21 条与 faq-purchase / faq-selection 重复，独立问 190 条）
+## 常见问题主题页一览（8 页，问答 213 条；总览页 21 条与 faq-purchase / faq-selection 重复，独立问 192 条）
 
 | md 文件 | 页面标题 | 问答条数 | 官网原文 |
 | --- | --- | ---: | --- |
 | [`faq/faq-acoustic.md`](faq/faq-acoustic.md) | 防水透声膜常见问题 | 32 | [原文](https://www.shenzhensandeli.com/faq-acoustic.html) |
-| [`faq/faq-audio.md`](faq/faq-audio.md) | 防水透音膜常见问题 | 35 | [原文](https://www.shenzhensandeli.com/faq-audio.html) |
-| [`faq/faq-pressure.md`](faq/faq-pressure.md) | 泄压平衡透气膜常见问题 | 20 | [原文](https://www.shenzhensandeli.com/faq-pressure.html) |
+| [`faq/faq-audio.md`](faq/faq-audio.md) | 防水透音膜常见问题 | 36 | [原文](https://www.shenzhensandeli.com/faq-audio.html) |
+| [`faq/faq-pressure.md`](faq/faq-pressure.md) | 泄压平衡透气膜常见问题 | 21 | [原文](https://www.shenzhensandeli.com/faq-pressure.html) |
 | [`faq/faq-purchase.md`](faq/faq-purchase.md) | 企业与采购资质常见问题 | 8 | [原文](https://www.shenzhensandeli.com/faq-purchase.html) |
 | [`faq/faq-selection.md`](faq/faq-selection.md) | 选型与参数常见问题 | 13 | [原文](https://www.shenzhensandeli.com/faq-selection.html) |
 | [`faq/faq-waterproof-2.md`](faq/faq-waterproof-2.md) | 防水透气膜常见问题：个护家电与影像数码 | 48 | [原文](https://www.shenzhensandeli.com/faq-waterproof-2.html) |

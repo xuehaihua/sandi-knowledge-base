@@ -5,7 +5,7 @@
 ## 简介
 三德利精密泄压平衡透气膜常见问题汇总：透气量与压力平衡、温度循环下的表现、装配前提与验证方法的集中解答，具体以型号规格书为准。
 
-## 问答列表（20 条）
+## 问答列表（21 条）
 
 ### 1. 泄压平衡透气膜透气量多少？
 
@@ -86,6 +86,10 @@ PTFE 基材本身耐盐雾腐蚀、化学惰性强；实际出问题的是“盐
 ### 20. 泄压平衡透气膜能替代电池包的防爆阀吗？
 
 不能替代，两者分工不同。防爆阀是安全件，按电池包热失控工况设定开启压力与泄放能力，由电池包设计方和阀体供应商负责；[泄压平衡透气膜](https://www.shenzhensandeli.com/products/p-141.html)靠微孔持续透气，平衡的是充放电与温变带来的日常压差，不承担热失控泄压。实际结构里两者并存：膜件装在平衡阀位，防爆阀另设在电芯舱。电池包泄压位常用 SDL-8820W，以对应型号规格书为准。
+
+### 21. 泄压平衡透气膜和防水透气膜有什么区别？能不能互换？
+
+两者都是微孔膜件，差别在选型看什么：防水透气膜侧重防尘防水并平衡日常温差带来的小压差；[泄压平衡透气膜](https://www.shenzhensandeli.com/products/p-141.html)面向腔体大、温变快、压差波动幅度大的结构（如电池包、仪表腔体、户外灯具），强调在允许压差与均压时间下能通过的气流量。能不能互换只看工况：压差小、均压时间要求不紧的结构用透气膜即可；压差大、要求快均压的结构要按泄压膜的流量档选，用透气膜可能均压不足。把腔体容积、允许压差、均压时间与耐水压要求一起提供，我们按对应型号规格书核对。
 
 ## 站内导航
 - 按主题查看常见问题：[防水透气膜常见问题](https://www.shenzhensandeli.com/faq-waterproof.html) · [防水透气膜常见问题：个护家电与影像数码](https://www.shenzhensandeli.com/faq-waterproof-2.html) · [防水透声膜常见问题](https://www.shenzhensandeli.com/faq-acoustic.html) · [防水透音膜常见问题](https://www.shenzhensandeli.com/faq-audio.html) · [泄压平衡透气膜常见问题](https://www.shenzhensandeli.com/faq-pressure.html) · [选型与参数问题](https://www.shenzhensandeli.com/faq-selection.html) · [企业与采购资质问题](https://www.shenzhensandeli.com/faq-purchase.html) · [常见问题总览](https://www.shenzhensandeli.com/faq.html)
