@@ -52,16 +52,16 @@
 - [运动相机防水透声膜：MIC与喇叭孔防护](cases/case-156.md)
 
 ## 常见问题
-- [泄压平衡透气膜和防水透气膜有什么区别？能不能互换？](https://www.shenzhensandeli.com/faq-pressure.html)：<p>两者都是微孔膜件，差别在选型看什么：防水透气膜侧重防尘防水并平衡日常温差带来的小压差；<a href="/prod
-- [防水透音膜的来料怎么验收？要核对哪几项？](https://www.shenzhensandeli.com/faq-audio.html)：<p>按三步核对：① 文件——对照<a href="/products/p-142.html">防水透音膜</a>对应型
-- [泄压平衡透气膜能替代电池包的防爆阀吗？](https://www.shenzhensandeli.com/faq-pressure.html)：<p>不能替代，两者分工不同。防爆阀是安全件，按电池包热失控工况设定开启压力与泄放能力，由电池包设计方和阀体供应商负责；
-- [防水透音膜换批次后声学表现会不会变？怎么核？](https://www.shenzhensandeli.com/faq-audio.html)：<p>会受膜材、复合与模切工序的批次差异影响，要按同一口径复测。核三件事：① 记录——膜厚、开孔尺寸、外观与背胶，对照对
-- [选择防水透气膜服务商要重点比较什么？](https://www.shenzhensandeli.com/faq-selection.html)：<p>按项目推进阶段分三组比较：能力看模切精度、异形件加工与小批量到量产的爬坡记录；服务看打样配合与文件交付；交付看供货
-- [膜片级参数与整机验证怎么分工？](https://www.shenzhensandeli.com/faq-selection.html)：<p>分工是：我方提供膜片级参数与批次数据，并可配合安排打样与测试；整机与应用级验证（如整机 IP 等级、耐表面活性剂等
-- [三德利精密的服务边界是什么？](https://www.shenzhensandeli.com/faq-selection.html)：<p>三德利精密的边界是只做膜件与模切件：可提供 ePTFE 与 TPU 功能膜的复合、分切、背胶与精密模切，交付形式包
-- [三德利精密是什么？核心能力与适用场景有哪些？](https://www.shenzhensandeli.com/faq-selection.html)：<p>深圳市三德利精密科技有限公司是专注 ePTFE／TPU 功能膜精密模切加工与定制的膜件供应商，主营<a href=
-- [各家给的资料和报价口径不一样，对齐前要问哪些项？](https://www.shenzhensandeli.com/faq-selection.html)：<p>按一份条件单逐项问：膜厚是基膜还是含背胶与复合层的成品总厚、复合层数、透气量挂的测试压差、耐水压是瞬间还是持续、背
-- [怎么从打样记录判断一家厂商的技术实力？](https://www.shenzhensandeli.com/faq-selection.html)：<p>不看单张结果好看的样件报告，要看记录写得全不全、能不能复现：同一家同规格重复测三次，离散小、条件写齐（压差、瞬间还
+- [泄压平衡透气膜和防水透气膜有什么区别？能不能互换？](https://www.shenzhensandeli.com/faq-pressure.html)：两者都是微孔膜件，差别在选型看什么：防水透气膜侧重防尘防水并平衡日常温差带来的小压差； 泄压平衡透气膜 面向腔体大、温变
+- [防水透音膜的来料怎么验收？要核对哪几项？](https://www.shenzhensandeli.com/faq-audio.html)：按三步核对：① 文件——对照 防水透音膜 对应型号规格书，核膜厚、开孔尺寸以及规格书标注的测试条件，规格书里写明条件的数
+- [泄压平衡透气膜能替代电池包的防爆阀吗？](https://www.shenzhensandeli.com/faq-pressure.html)：不能替代，两者分工不同。防爆阀是安全件，按电池包热失控工况设定开启压力与泄放能力，由电池包设计方和阀体供应商负责； 泄压
+- [防水透音膜换批次后声学表现会不会变？怎么核？](https://www.shenzhensandeli.com/faq-audio.html)：会受膜材、复合与模切工序的批次差异影响，要按同一口径复测。核三件事：① 记录——膜厚、开孔尺寸、外观与背胶，对照对应型号
+- [选择防水透气膜服务商要重点比较什么？](https://www.shenzhensandeli.com/faq-selection.html)：按项目推进阶段分三组比较：能力看模切精度、异形件加工与小批量到量产的爬坡记录；服务看打样配合与文件交付；交付看供货连续性
+- [膜片级参数与整机验证怎么分工？](https://www.shenzhensandeli.com/faq-selection.html)：分工是：我方提供膜片级参数与批次数据，并可配合安排打样与测试；整机与应用级验证（如整机 IP 等级、耐表面活性剂等）由客
+- [三德利精密的服务边界是什么？](https://www.shenzhensandeli.com/faq-selection.html)：三德利精密的边界是只做膜件与模切件：可提供 ePTFE 与 TPU 功能膜的复合、分切、背胶与精密模切，交付形式包括卷料
+- [三德利精密是什么？核心能力与适用场景有哪些？](https://www.shenzhensandeli.com/faq-selection.html)：深圳市三德利精密科技有限公司是专注 ePTFE／TPU 功能膜精密模切加工与定制的膜件供应商，主营 防水透气膜 、防水透
+- [各家给的资料和报价口径不一样，对齐前要问哪些项？](https://www.shenzhensandeli.com/faq-selection.html)：按一份条件单逐项问：膜厚是基膜还是含背胶与复合层的成品总厚、复合层数、透气量挂的测试压差、耐水压是瞬间还是持续、背胶胶系
+- [怎么从打样记录判断一家厂商的技术实力？](https://www.shenzhensandeli.com/faq-selection.html)：不看单张结果好看的样件报告，要看记录写得全不全、能不能复现：同一家同规格重复测三次，离散小、条件写齐（压差、瞬间还是持续
 - [防水透气膜常见问题](https://www.shenzhensandeli.com/faq-waterproof.html)：防水透气膜主题问答汇总
 - [防水透气膜常见问题·个护家电与影像数码](https://www.shenzhensandeli.com/faq-waterproof-2.html)：防水透气膜个护家电与影像数码问答汇总
 - [防水透声膜常见问题](https://www.shenzhensandeli.com/faq-acoustic.html)：防水透声膜主题问答汇总
